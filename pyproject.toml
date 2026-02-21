@@ -1,0 +1,18 @@
+[project]
+name = "wealthsimple-trades-processor"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Brandt Davis",email = "brandtd77@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+]
+
+[tool.poetry]
+packages = [{include = "wealthsimple_trades_processor", from = "src"}]
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
